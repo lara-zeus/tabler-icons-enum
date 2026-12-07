@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://larazeus.com"><img src="https://larazeus.com/images/lara-zeus-tabler-icons-enum.webp?v=3" /></a>
+<a href="https://larazeus.com"><img src="https://larazeus.com/images/lara-zeus-tabler-icons-enum.webp?v=4" /></a>
 </p>
 
 <h4 align="center">Lara-zeus tabler icons enum، to be used with filamentPHP.</h4>
